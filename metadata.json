@@ -1,0 +1,7 @@
+{
+  "name": "NoteGenius AI",
+  "description": "A Notion-style AI-powered note-taking app with audio recording, real-time transcription, and intelligent summarization using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
